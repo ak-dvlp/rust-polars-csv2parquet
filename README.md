@@ -6,11 +6,6 @@
 
 #### Клонируйте репозиторий и перейдите в директорию проекта
 
-```bash
-git clone https://github.com/ak-dvlp/rust-polars-csv2parquet.git
-cd rust-polars-csv2parquet
-```
-
 #### Добавьте CSV-файлы в папку data/csv
 
 #### Выполните сборку и запуск проекта
