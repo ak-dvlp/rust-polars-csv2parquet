@@ -9,8 +9,8 @@ const MAX_FILE_SIZE_BYTES: u64 = 45 * 1024 * 1024;
 const SAMPLE_SIZE: usize = 10_000;
 
 fn main() {
-    let csv_dir = "../data/csv";
-    let parquet_dir = "../data/parquet";
+    let csv_dir = "./data/csv";
+    let parquet_dir = "./data/parquet";
 
     println!("Запуск процесса конвертации...");
 
